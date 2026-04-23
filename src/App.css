@@ -1,0 +1,35 @@
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body{
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f2f2f2;
+  color: #3e3e3e;
+}
+
+.container{
+  width: 100vw;
+  padding: 80px;
+}
+
+header{
+  height: 80px;
+  display: flex;
+  justify-content: center;
+  border-bottom: 1px solid #2e7d32;
+}
+
+.pizza-grid{
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+  gap: 20px;
+  padding: 50px;
+}
+
+.content{
+  padding: 20px;
+  border-bottom: 1px solid #717171;
+}
